@@ -1,0 +1,105 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: monospace;
+    min-height: 100vh;
+    background: linear-gradient(35deg, #2641ad 0%,#0556e1 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    position: relative;
+    background-color: aliceblue;
+    width: 550px;
+    /* height: 200px; */
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+
+.card__content{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    height: 100px;
+}
+
+picture{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.card__texts{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 10px;
+}
+
+.card__buttons{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 10px;
+    height: 100px;
+}
+
+button{
+    margin: 0 15px 15px 0;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.card__buttons button:first-child{
+    background-color: #1163f2;
+    color: white;
+}
+
+
+.card__logo{
+    width: 50px;
+    height: 50px;
+    display: block;
+}
+
+/* Media Queries */
+@media (max-width: 600px) {
+    .card{
+        width: 90%;
+        padding: 10px;
+    }
+    .card__content{
+        flex-direction: column;
+        height: auto;
+    }
+    .card__buttons{
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        margin-top: 10px;
+    }
+    button{
+        margin: 0 10px 10px 0;
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+    picture{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+}
